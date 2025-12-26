@@ -1,7 +1,7 @@
 package com.eduard.animals;
 
 public class Dog extends Animal {
-    public Dog(String name, int age) {
+    public Dog(String name, int age) throws InvalidAnimalDataException {
         super(name, age);
     }
 
@@ -10,4 +10,5 @@ public class Dog extends Animal {
         System.out.println(name + " говорит: Гав!");
     }
 }
+
 

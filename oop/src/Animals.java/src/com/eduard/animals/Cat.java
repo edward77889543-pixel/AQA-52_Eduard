@@ -1,7 +1,7 @@
 package com.eduard.animals;
 
 public class Cat extends Animal {
-    public Cat(String name, int age) {
+    public Cat(String name, int age) throws InvalidAnimalDataException {
         super(name, age);
     }
 
